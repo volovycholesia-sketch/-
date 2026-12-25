@@ -1,0 +1,391 @@
+body {
+    background: rgb(20, 6, 144);
+     font-family: Arial;
+    margin: 0;
+}
+header {
+    background: rgb(0, 123, 255);
+    padding: 10px;
+    color: rgb(255, 158, 98);
+    border-radius: 10px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+}
+
+main {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    
+   
+   background: linear-gradient(135deg, rgb(255, 255, 255), rgb(243, 1, 1));
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    width: 80%;
+    
+    
+    border: 10px solid #ff0000;
+    padding: 10px 30px; 
+}
+
+nav a {
+    color: rgb(34, 22, 94);
+    text-align: center;
+    padding: 20px;
+    padding: 18px;
+
+}
+
+nav a:hover{
+    background-color: #f0eded;
+    color: rgb(0, 28, 243);
+    border-radius: 10px;
+    transition: all 1s;
+}
+
+main h1 {
+    text-align: center;
+}
+main img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 4px;
+    max-width:90%
+}
+main p {
+    line-height: 1.5;
+}
+main li {
+    line-height: 1.5;
+}
+main iframe{
+    width: 100%;
+}
+.video
+{
+    width: 1200px;
+    max-width: 90%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+#Pl_h {
+    color: rgb(0, 255, 251);
+}
+.transf{
+    transform: rotate(180deg)scaleX(-1);
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;        /* Переносить картинки на новий рядок, якщо не влазять */
+    justify-content: center;
+    gap: 15px;              /* Відступи між картками */
+}
+
+.gallery_item {
+    border: 2px solid #ccc;
+    border-radius: 16px;
+    width: 300px;           /* Фіксована ширина картки, щоб вона не вилазила за екран */
+    max-width: 100%;        /* На вузькому екрані стискається під ширину блоку */
+    overflow: hidden;       /* Обрізає все, що вилазить при наближенні */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    background-color: rgba(255, 255, 255, 0.8);
+    transition: transform 0.3s ease, border 0.3s ease;
+}
+
+.gallery_item img {
+    width: 100%;            /* Картинка рівно по ширині картки */
+    height: 200px;          /* Одинакова висота для всіх фото */
+    object-fit: cover;      /* Обрізає зайве без сплющування */
+    display: block;
+    margin: 0;
+}
+
+.gallery_item .desc {
+    padding: 10px;
+    text-align: center;
+}
+
+.gallery_item:hover {
+    border: 4px dashed rgb(255, 255, 255);
+}
+.gallery_item a {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: none;
+}
+
+/* Растягиваем картинку ровно на всю ширину карточки */
+.gallery_item img {
+  width: 100%;
+  max-width: 100%;
+  height: 250px;        /* Можете поменять высоту (например, 220px или 300px) */
+  object-fit: cover;    /* Чтобы вертикальное фото красиво заполнило блок без искажений */
+  border-radius: 14px 14px 0 0; /* Скругляем только верхние углы под форму карточки */
+  margin: 0;
+}
+.gallery_item {
+  padding: 12px;          /* Отступ от краёв карточки до картинки (можно поменять на 8px или 15px) */
+  box-sizing: border-box; /* Чтобы отступ не увеличивал ширину карточки */
+}
+
+.gallery_item img {
+  border-radius: 12px;    /* Скругляем все 4 угла картинки, чтобы она гармонично смотрелась внутри рамки */
+}
+.gallery > *:first-child {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* 2. Выравниваем все карточки по центру в аккуратную сетку */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* 3. Делаем ВСЕ карточки строго одинаковой ширины и высоты */
+.gallery_item {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+h1 {
+            color: #021665;
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            font-size: 42px;
+            margin: 10px 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+    p {
+    border: 2px solid #00008b; /* Синяя обводка вокруг абзацев */
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.6); /* Легкий светлый фон */
+    transition: 0.3s;
+}
+
+p:hover {
+    border-color: #cc0000; /* Рамка становится красной при наведении */
+    background-color: #ffffff; /* Фон становится белым */
+    transform: scale(1.02); /* Легкое увеличение */
+}
+h1 {
+    border: 4px solid #cc0000; /* Красная обводка */
+    padding: 10px 25px;
+    display: inline-block; /* Рамка ровно по размеру слова */
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+h1:hover {
+    background-color: #cc0000; /* Красный фон при наведении */
+    color: #ffffff; /* Белые буквы при наведении */
+    box-shadow: 6px 6px 0px #6d6def; /* Синяя тень */
+    transform: translate(-3px, -3px);
+}
+a {
+    color: #3c00ff; /* Белый текст, чтобы было хорошо видно */
+    text-decoration: none; /* Убираем стандартное подчеркивание */
+    font-weight: bold;
+    padding: 6px 14px;
+    margin: 0 5px;
+    border: 2px solid #ff0303;
+    border-radius: 5px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* Эффект при наведении на кнопку меню */
+a:hover {
+    background-color: #cc0000; /* Заливается красным */
+    border-color: #cc0000;
+   
+    transform: translateY(-2px); /* Кнопка слегка подпрыгивает вверх */
+}
+@keyframes floating {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+img {
+  max-width: 100%;      /* Не дає картинці вилазити за ширину блоку */
+  height: auto;         /* Зберігає правильні пропорції */
+  display: block;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  animation: floating 3s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  animation-play-state: paused;
+  transform: scale(1.05);
+}
+nav {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+  text-decoration: none;
+  color: #8b0000;
+  font-weight: bold;
+  padding: 8px 16px;
+  margin: 0 5px;
+  border-radius: 8px;
+  border: 2px solid #cc0000;
+  background-color: #fff8e7;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #cc0000;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* 2. Аккуратный заголовок ІСПАНІЯ */
+main h1 {
+  color: #8b0000;
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 3px solid #cc0000;
+  border-radius: 12px;
+  padding: 10px 30px;
+  margin: 15px auto;
+  display: table;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* 3. Красивые красные линии-разделители */
+hr {
+  border: none;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #cc0000, transparent);
+  margin: 15px 0;
+}
+
+/* 4. Удобный и читаемый текст в карточках */
+main p, main ul {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-left: 5px solid #cc0000;
+  border-radius: 10px;
+  padding: 15px 25px;
+  font-size: 16px;
+  color: #222222;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 5. Выравниваем флаг и нижний коллаж по центру */
+main > img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+body {
+    background-image: 
+        radial-gradient(rgba(255, 255, 255, 0.25) 2px, transparent 2px),
+        linear-gradient(180deg, #0b0354 0%, #140690 50%, #1e10b5 100%);
+    background-size: 40px 40px, 100% 100%;
+}
+
+/* 2. Плавное появление главной рамки и красивое свечение */
+main {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), 0 0 25px rgba(255, 50, 50, 0.45);
+    animation: fadeInPage 0.6s ease-out;
+}
+
+@keyframes fadeInPage {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 3. Крутой подъём карточек в галерее при наведении */
+
+.gallery_item {
+    box-shadow: 0 0 22px rgba(255, 255, 255, 0.9), 0 0 35px rgba(255, 209, 102, 0.75) !important;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease !important;
+}
+
+
+.gallery_item:hover {
+    box-shadow: 0 0 35px rgba(255, 255, 255, 1), 0 0 55px rgba(255, 209, 102, 1) !important;
+    transform: translateY(-8px) scale(1.03) !important;
+}
+/* 4. Кнопка-прикольчик со случайными фактами */
+.secret-box {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.secret-btn {
+    background: linear-gradient(135deg, #ff9f1c, #ff3333);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 26px;
+    border: 3px solid #ffffff;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #8b0000, 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.15s ease;
+}
+
+.secret-btn:hover {
+    transform: translateY(-3px) scale(1.04);
+}
+
+.secret-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #8b0000;
+}
+
+.secret-result {
+    margin-top: 14px;
+    background: #fffbeb;
+    border: 3px dashed #ff9f1c;
+    color: #8b0000;
+    padding: 14px 20px;
+    border-radius: 14px;
+    font-weight: bold;
+    font-size: 16px;
+    display: none;
+    animation: fadeInPage 0.3s ease;
+}
+body {
+    background-color: #6b9006 !important;
+    background-image: 
+        radial-gradient(rgba(255, 255, 255, 0.25) 2px, transparent 2px),
+        linear-gradient(180deg, #0b0354 0%, #140690 50%, #1e10b5 100%) !important;
+    background-size: 35px 35px, 100% 100% !important;
+    background-repeat: repeat, no-repeat !important;
+    background-attachment: fixed !important;
+}
+footer {
+    margin-top: 20px;
+    background-color: #004012;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}

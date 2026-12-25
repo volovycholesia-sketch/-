@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Австралія</title>
+  <link rel="stylesheet"href= "style5.css">
+</head>
+<body>
+<header>
+      <nav>
+                 <a href="AboutAvtir.html">Головна</a>
+           
+                 <a href="index.html">Країни світу></a>
+                  <a href="Germany.html">Про Німечину</a>
+                  <a href="Polsha.html">Польща</a>
+                  <a href="Spanish.html">Про Іспанію</a>
+                  <a href="Avsralia.html">Про Австралію</a>
+                  <a href="Japan.html">Про Японію</a>
+            </nav>
+</header>
+<main>
+  <img src = "img/Flag_of_Australia_(converted).svg.webp"width = "600" height="400"> 
+    <h1>Австралія</h1>
+
+    <p>Австралія (Австралійський Союз) — це незалежна федеративна держава та єдиний континент-країна в Південній півкулі.</p>
+    <p>Країна посідає шосте місце у світі за площею (близько 7,69 млн км²) і відома своєю унікальною екосистемою, високим рівнем життя та багатою природною спадщиною</p>
+    
+         
+    <img src="img/depositphotos_59103267-stock-photo-perth.jpg" alt="Фото Коллаж" width="300" height="400">
+    <h2>Факти про <p> <strong><em><u>Австралію:</u></em></strong></p></h2>
+        <ul>
+            <li><p><strong>Єдина</strong> у світі держава, яка займає цілий континент, а також острів Тасманія та низку менших островів у Південній півкулі.</p><li>
+            <li><p><strong>Столиця та міста .</strong> Столицею є Канберра, хоча найбільшими та найвідомішими мегаполісами є Сідней, Мельбурн, Брисбен і Перт.</p><li>    
+            <li><p><strong>Населення.</strong> У країні проживає близько 27,9 млн осіб (станом на 2026 рік), причому понад 85% жителів зосереджено на узбережжі в межах 50 км від океану.</p><li>  
+            <li><p><strong>Мова та валюта</strong>. Офіційною мовою є англійська (австралійський варіант), а національною валютою — австралійський долар (AUD).</p><li>
+            <li><p><strong>Державний устрій</strong>. Це федеративна конституційна монархія у складі Співдружності націй, де главою держави є британський монарх, представлений генерал-губернатором, а уряд очолює прем'єр-міністр.</p><li>
+            </ul>   
+          
+          
+          <audio controls>
+    <source src="audio/0-01-05-382ff528bdb3dc215cc099cc999e140b9e9fe9ea7175048e492153382edfbb75_da8ae8544768473a.m4a" type="audio/ogg">
+</audio> 
+ <div class="row">
+  <div class="card w-70">
+    <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <div class="card w-30">
+    <div class="gallery">
+      <h2>Галерея Австралії</h2>
+      <div class="gallery_item">
+        <a href="img/gallery_first_104974.jpg" target="_blank">
+          <img src="img/gallery_first_104974.jpg"alt="Голд-Кост">
+        </a>
+        <div class="desc"> 1 Голд-Кост </div>
+      </div>
+      <div class="gallery_item">
+        <a href="img//foto_15_6.jpg" target="_blank">
+          <img src="img//foto_15_6.jpg"alt="Сіджес, Іспанія.">
+        </a>
+        <div class="desc"> Сіджес, Іспанія. </div>
+      </div>
+      <div class="gallery_item">
+        <a href="img/galery_Spanish/images.jpe" target="_blank">
+          <img src="img/galery_Spanish/images.jpe"alt="Тосса-де-Мар">
+        </a>
+        <div class="desc"> Тосса-де-Мар </div>
+      </div>
+      <div class="gallery_item">
+        <a href="img/galery_Spanish/images (1).jpe" target="_blank">
+          <img src="img/galery_Spanish/images (1).jpe"alt="Озеро Вальє">
+        </a>
+        <div class="desc"> Озеро Вальє </div>
+      </div>
+    </div>
+        
+    
+        <div class="secret-box">
+    <button type="button" class="secret-btn" onclick="showRandomFact()">🎲 Цікавий факт про країну!</button>
+    <div class="secret-result" id="secret-result"></div>
+</div>
+
+<script>
+    const countryFacts = [
+        "🦘 В Австралії мешкає більше кенгуру, ніж людей — приблизно 50 мільйонів!",
+        "🏖️ Узбережжя Австралії налічує більше 10 000 пляжів!",
+        "🐨 Коали сплять до 20 годин на добу і майже не п'ють воду.",
+        "🦩 На півдні Австралії є яскраво-рожеве озеро Хіллер!"
+    ];
+
+    function showRandomFact() {
+        const res = document.getElementById('secret-result');
+        res.innerText = countryFacts[Math.floor(Math.random() * countryFacts.length)];
+        res.style.display = 'block';
+    }    
+    </script>
+</main>
+   <footer>
+        &copy; 2026 Усі права застережено.  Усі дані взято з відкритих джерел.
+        <a style="color: rgb(255, 0, 0);"href="Form.html">Залишити відгук</a>
+    </footer>
+</body>
+
+</html>
