@@ -1,0 +1,285 @@
+body {
+    background: rgb(186, 225, 255);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background: rgb(28, 107, 160);
+    padding: 10px;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+}
+
+main {
+    background: linear-gradient(135deg, rgb(52, 152, 219), rgb(255, 255, 255));
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    border-radius: 10px;
+    width: 80%;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    text-align: center;
+    padding: 18px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #ffffff;
+    color: rgb(28, 107, 160);
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+main h1 {
+    text-align: center;
+}
+
+main img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 12px;
+    max-width: 90%;
+    height: auto; /* Чтобы картинки не растягивались */
+}
+
+/* Специальный стиль для главной картинки Деда Мороза */
+.main-hero-img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    object-fit: cover;
+    border: 5px solid #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(28, 107, 160, 0.45);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.main-hero-img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 28px rgba(255, 255, 255, 0.8);
+}
+
+main p, main li {
+    line-height: 1.5;
+}
+
+main iframe {
+    width: 100%;
+}
+
+.video {
+    width: 1200px;
+    max-width: 90%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#Dm_h {
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 6px rgba(15, 65, 105, 0.6);
+    font-size: 36px;
+    margin-top: 15px;
+}
+
+.gallery {
+    display: inline-block;
+    width: 240px;
+}
+
+.galery_container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.gallery_item {
+    margin-top: 10px;
+    border: 1px solid #ffffff;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 5px;
+    width: 240px;
+    float: left;
+    transition: 0.3s;
+}
+
+.gallery_item img {
+    width: auto;
+    height: 80%;
+    margin-top: 5px;
+}
+
+.gallery_item .desc {
+    padding: 10px;
+    text-align: center;
+    color: rgb(28, 107, 160);
+    font-weight: bold;
+}
+
+.gallery_item:hover {
+    border: 4px dashed rgb(28, 107, 160);
+    transform: scale(1.15);
+}
+
+.collage:hover {
+    transform: scale(1.05) rotate(3deg);
+    transition: 0.3s;
+}
+
+h2 {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #1a3c5a;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+th {
+    background-color: #1c6ba0;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: center;
+    padding: 12px 16px;
+}
+
+td {
+    padding: 12px 16px;
+    color: #333333;
+    border-bottom: 1px solid #e1f0fa;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f8ff;
+}
+
+tr:hover {
+    background-color: #bce0fd;
+    transition: 0.2s;
+}
+
+th:first-child, td:first-child {
+    text-align: center;
+    width: 50px;
+}
+
+.card {
+    background: rgba(169, 214, 245, 0.85);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+}
+
+.w-30 {
+    width: 30%;
+}
+
+.w-70 {
+    width: 70%;
+}
+
+footer {
+    margin-top: 20px;
+    background-color: #1c6ba0;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.main-hero-img {
+    width: auto;
+    max-width: 100%;
+    max-height: 360px; /* Ограничиваем высоту, чтобы картинка не была огромной */
+    height: auto;
+    border: 5px solid #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(28, 107, 160, 0.45);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(186, 225, 255);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background: rgb(28, 107, 160);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px auto 0 auto;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    transition: all 0.4s;
+}
+
+nav a:hover {
+    background-color: #ffffff;
+    color: rgb(28, 107, 160);
+}
+
+/* Стиль для картинки */
+.main-hero-img {
+    display: block;
+    margin: 0 auto;
+    width: auto;
+    max-width: 100%;
+    max-height: 360px;
+    height: auto;
+    border: 5px solid #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(28, 107, 160, 0.45);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.main-hero-img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 28px rgba(255, 255, 255, 0.85);
+}

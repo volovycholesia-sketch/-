@@ -1,0 +1,423 @@
+body {
+    background: rgb(233, 65, 163);
+     font-family: Arial;
+    margin: 0;
+}
+header {
+    background: rgb(227, 136, 136);
+    padding: 10px;
+    color: rgb(188, 135, 135);
+    border-radius: 10px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+}
+main{
+    background: linear-gradient(135deg, rgb(252, 128, 169), rgb(246, 48, 140));
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    border-radius: 10px;
+    width: 80%;
+}
+nav a {
+    color: rgb(80, 22, 94);
+    text-align: center;
+    padding: 20px;
+    padding: 18px;
+
+}
+
+nav a:hover{
+    background-color: #5e0909;
+    color: rgb(241, 144, 144);
+    border-radius: 10px;
+     transition: all 1s;
+}
+main h1 {
+    text-align: center;
+}
+main img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 4px;
+    max-width:90%
+}
+main p {
+    line-height: 1.5;
+}
+main li {
+    line-height: 1.5;
+}
+.transf{
+    transform: rotate(180deg)scaleX(-1);
+}
+.gallery{
+     display: inline-block;
+}
+.gallery_item{
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 200px;
+    float: left;
+}
+.gallery_item img {
+    width: auto;
+    height: 80%;
+    margin-top: 5px;
+}
+.gallery_item .desc{
+    padding: 10px;
+    text-align: center;
+}
+.gallery_item:hover{
+    border: 6px dashed rgb(247, 0, 54);
+}
+h1 {
+    border: 4px solid #aa00cc; /* Красная обводка */
+    padding: 10px 25px;
+    display: inline-block; /* Рамка ровно по размеру слова */
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+h1:hover {
+    background-color: #f84184; /* Красный фон при наведении */
+    color: #ca0e5fe8; /* Белые буквы при наведении */
+    box-shadow: 6px 6px 0px #00008b; /* Синяя тень */
+    transform: translate(-3px, -3px);
+}
+ p {
+    border: 2px solid #e674ea; /* Синяя обводка вокруг абзацев */
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.6); /* Легкий светлый фон */
+    transition: 0.3s;
+}
+
+p:hover {
+    border-color: #8100cc; /* Рамка становится красной при наведении */
+    background-color: #ff6161; /* Фон становится белым */
+    transform: scale(1.02); /* Легкое увеличение */
+}
+/* 1. Красивое меню сверху в виде кнопок */
+nav {
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: #800040;
+    background-color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    margin: 4px;
+    border: 2px solid #ff007f;
+    border-radius: 12px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #ff007f;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 0, 127, 0.4);
+}
+
+nav a:active {
+    transform: scale(0.92) translateY(2px);
+}
+
+/* 2. Аккуратные карточки для текста и списков */
+main p, main ul {
+    background-color: rgba(255, 255, 255, 0.88);
+    border-left: 6px solid #ff007f;
+    border-radius: 12px;
+    padding: 15px 25px;
+    margin: 12px 0;
+    color: #33001a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+main p:hover, main ul:hover {
+    background-color: #ffffff;
+    transform: scale(1.01);
+}
+
+/* 3. Плавучесть и неоновое свечение для обычных фото (с котиками и портретом) */
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+
+main > img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 18px;
+    border: 4px solid #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    animation: floating 3s ease-in-out infinite;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+main > img:hover {
+    animation-play-state: paused;
+    transform: scale(1.06);
+    box-shadow: 
+        0 0 20px #ffffff,
+        0 0 45px #ff66b2,
+        0 0 75px #ff007f;
+}
+
+/* 4. Выравниваем видео и аудио по центру */
+main iframe, main audio {
+    display: block;
+    margin: 15px auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* 5. Выравниваем «Галерея мене» по центру как в Австралии и Испании */
+.gallery > *:first-child {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 26px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(128, 0, 64, 0.6);
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gallery_item {
+    width: 260px;
+    max-width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 2px solid #ffb3d9;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    animation: floating 3s ease-in-out infinite;
+    transition: transform 0.3s ease, border 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery_item a {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: none;
+}
+
+.gallery_item img {
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 0;
+    animation: none;
+    box-shadow: none;
+}
+
+.gallery_item .desc {
+    padding: 10px 5px 4px 5px;
+    text-align: center;
+    font-weight: bold;
+    color: #800040;
+}
+
+/* Волна и ярко-розовый неон при наведении на карточки */
+.gallery_item:nth-child(2) { animation-delay: 0.4s; }
+.gallery_item:nth-child(3) { animation-delay: 0.8s; }
+.gallery_item:nth-child(4) { animation-delay: 1.2s; }
+.gallery_item:nth-child(5) { animation-delay: 1.6s; }
+
+.gallery_item:hover {
+    animation-play-state: paused;
+    transform: scale(1.07) rotate(2deg);
+    border: 4px dashed #ff007f;
+    box-shadow: 
+        0 0 20px #ffffff,
+        0 0 45px #ff66cc,
+        0 0 80px #ff007f;
+}
+
+.gallery_item:nth-child(even):hover {
+    transform: scale(1.07) rotate(-2deg);
+}
+
+/* 6. Живой переливающийся розовый фон */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+main {
+    background: linear-gradient(135deg, #ff7eb3, #ff1493, #ff69b4);
+    background-size: 200% 200%;
+    animation: gradientBG 8s ease infinite;
+}
+footer {
+    margin-top: 20px;
+    background-color: #530101;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+/* 7. Розовый скроллбар и выделение текста */
+::-webkit-scrollbar {
+    width: 12px;
+}
+::-webkit-scrollbar-track {
+    background: #ffe6f2;
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#ff007f, #ff80bf);
+    border-radius: 10px;
+    border: 2px solid #ffe6f2;
+}
+
+::selection {
+    background-color: #ff007f;
+    color: #ffffff;
+}
+.gallery_item {
+    height: auto !important;      /* Разрешает карточке растягиваться вниз под текст */
+    min-height: 270px;
+    overflow: visible;            /* Не обрезает нижнюю часть с подписью */
+}
+.galery_container{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.gallery_item .desc {
+    display: block !important;
+    color: #f85fab !important;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 5px 5px 5px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse; /* Убирает двойные рамки */
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f38d8d;
+  border-radius: 10px; /* Скругленные углы */
+  overflow: hidden; /* Чтобы фон не вылезал за скругления */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Легкая тень */
+}
+
+td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f97070;
+}
+
+
+tr:hover {
+  background-color: #ff2c61;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+td,th{
+    border: 4px solid  rgb(163, 48, 67);
+    padding: 4px;
+}
+
+
+tr:nth-child(even){
+    background-color: rgb(219, 95, 95);
+}
+h2 {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #333;
+  margin-bottom: 15px;
+}
+/* Аккуратный и легкий стиль для таблицы с толстыми линиями */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    font-family: Arial, sans-serif;
+    color: #33001a;
+    margin: 15px 0;
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 4px solid #ff0055; /* Толстые ярко-розовые линии */
+}
+
+/* Полосатость строк (чередование) */
+tr:nth-child(even) {
+    background-color: #ffe6f2;
+}
+
+/* Выравнивание для номера и возраста */
+td:first-child, td:last-child {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Подсветка при наведении */
+tr:hover {
+    background-color: #ffb3d9;
+    transition: 0.2s;
+}
+table {
+    overflow: visible !important;
+    border-radius: 0 !important;
+}
+
+table, th, td {
+    border: 8px solid #ff004c !important;
+}
+.card{
+    background: rgb(252, 92, 92);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.row {
+    display: flex;
+    flex-direction: row;
+}
+.w-30{
+    width: 30%;
+}
+.w-70{
+    width: 70%;
+}
+
+
